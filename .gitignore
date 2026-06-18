@@ -1,0 +1,19 @@
+# Cloned source corpus (regenerable via the loader cell)
+_frappe_repos/
+
+# Vector stores (regenerable; far over GitHub's 100MB limit)
+frappe_chroma_db/
+frappe_vector_store.json
+
+# Logs / scratch
+*.log
+err.log
+
+# OS / Python / Jupyter
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local tooling
+.claude/
